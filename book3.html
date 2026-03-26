@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Manali Booking Form</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+}
+
+.container {
+    width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1a252f;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Goa Tour Booking</h2>
+
+    <form>
+        <!-- Personal Details -->
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Address</label>
+        <textarea placeholder="Enter your address" required></textarea>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter phone number" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter email" required>
+
+        <!-- Booking Details -->
+        <label>Number of Persons</label>
+        <input type="number" min="1" placeholder="Enter number of persons" required>
+
+        <label>Travel Date</label>
+        <input type="date" required>
+
+        <!-- Payment Method -->
+        <label>Payment Method</label>
+        <select required>
+            <option value="">Select Payment</option>
+            <option>UPI</option>
+            <option>Credit Card</option>
+            <option>Debit Card</option>
+            <option>Net Banking</option>
+        </select>
+
+        <label>Additional Notes</label>
+        <textarea placeholder="Any special request..."></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
